@@ -7,5 +7,7 @@ The system is designed so you can use Foundry's built-in Active Effects feature 
 - **Sure Shot:** `system.tn.gun` (Number)
 - **Powerful Strikes/Spells/Item Pro:** `system.powerBoost.phys`, `system.powerBoost.mag`, `system.powerBoost.item` (Boolean)
 - **Amplify Group skills:** `system.hpMultiplier` and `system.mpMultiplier`
+- **Pierce:** `system.mods.pierce`.
+  - This is my own interpretation and not from the game, so it's ignored if the variant rule is turned off in the system settings (the default).
 
 [Koboldworks - Data Inspector]: https://gitlab.com/koboldworks/agnostic/data-inspector
