@@ -1,0 +1,1 @@
+This here's the official documentation for the SMT: Tokyo Conception system! The system is still in a prerelease state as of writing, so some features are still undergoing rapid changes and full docs for them could become outdated fast; I'll fill things in as the feature set gets more stable.
