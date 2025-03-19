@@ -58,7 +58,9 @@ Infinitely customizable 3D dice rolls. Really just a fun visual mod, but almost 
 
 Adds a customizable tray of buttons underneath the chat box; clicking the d20 symbol just above the chat box brings up an entire dice calculator.
 
-### [Easy Notes](
+### [Easy Notes](https://foundryvtt.com/packages/easy-notes)
+
+Adds a little button next to a player's name in the player list so they can take notes that persist between sessions. I constantly forget this exists, but I have a player who swears by it and complains if I don't turn it on XD
 
 - **Koboldworks - Data Inspector**: Lets you inspect the data of an actor or item with one click and no digging in the console. Great for finding Active Effect paths!
   - <https://gitlab.com/koboldworks/agnostic/data-inspector>
