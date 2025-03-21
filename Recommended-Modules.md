@@ -43,3 +43,7 @@ I use this to keep track of -kaja/-kunda stacks. If and when I get automation fo
 ### [Token Health](https://foundryvtt.com/packages/token-health)
 
 Lets you quickly assign damage to one or more tokens; select them, hit enter, type in the damage amount, and hit enter again. Keeps you from having to go adjust each token's individual HP if e.g. a lot of the same enemy take the same amount of damage from an AOE.
+
+### [Tokenizer](https://foundryvtt.com/packages/vtta-tokenizer)
+
+A powerful token creator/editor right inside Foundry. The [Token Frames](https://foundryvtt.com/packages/token-frames) module provides even more frames to choose from.
