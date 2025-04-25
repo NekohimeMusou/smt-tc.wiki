@@ -1,4 +1,4 @@
-This is mostly meant to replace the daunting list of Stuff in the "recommended modules" page with something friendlier, so a lot of the answers are going to be "try module X". That's mostly because I haven't had a ton of questions yet X3c
+This is an attempt to make the module recommendations friendlier to new Foundry users by listing problems that they solve, instead of presenting a bunch of module names.
 
 ## General Quality of Life
 
